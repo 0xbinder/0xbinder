@@ -1,2 +1,2 @@
 ## Meet 0xbinder 🕶️💻
-Learning Android Kernel Fuzzing and Exploitation.
+Learning Android Kernel and userland Fuzzing and Exploitation.
